@@ -1,0 +1,26 @@
+{
+  "name": "moodrecords",
+  "version": "1.0.0",
+  "description": "Mood tracking application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VladimirBartunek/MoodRecords.git"
+  },
+  "keywords": [],
+  "author": "Vladimir Bartunek",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/VladimirBartunek/MoodRecords/issues"
+  },
+  "homepage": "https://github.com/VladimirBartunek/MoodRecords#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  }
+}
